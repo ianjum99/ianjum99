@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ibrahim Anjum</h1>
-<h3 align="center"> Technical Founder at InferX</h3>
+<h3 align="center"> MLOps Engineer at Instadeep </h3>
 
 <h3 align="left">Connect with me:</h3>
 <p>LinkedIn: <a href="https://www.linkedin.com/in/ibrahim-anjum-359260150/">Here!!!</a></p>
